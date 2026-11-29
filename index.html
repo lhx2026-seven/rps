@@ -818,17 +818,17 @@
       <h2>統計</h2>
       <div id="statsList"></div>
       <div id="tournamentSummaryControl" class="hidden" style="margin-top:16px;">
-        <button type="button" id="freezeTournamentSummaryBtn">統整全部參賽者結果</button>
+        <button type="button" id="freezeTournamentSummaryBtn">總結比賽</button>
       </div>
-      <div id="frozenSummaryPanel" class="hidden" style="margin-top:16px;">
-        <h3>全部參賽者結果（遊戲已凍結）</h3>
-        <textarea id="frozenSummaryOutput" readonly style="width:100%; min-height:240px;"></textarea>
-      </div>
+      <details id="frozenSummaryPanel" class="hidden" style="margin-top:16px;">
+        <summary>總結比賽</summary>
+        <pre id="frozenSummaryOutput" style="white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;"></pre>
+      </details>
     </div>
 
   </div>
 
-  <script src="game.js"></script>
+  <script src="game.js?v=participant-summary"></script>
 </body>
 
 </html>
